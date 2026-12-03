@@ -1,6 +1,6 @@
 # 🗄️ PostgreSQL Multi-Dimensional Analytics (Power BI)
 
-![Dashboard Preview](dashboard_preview.png)
+![Dashboard Preview](dashboard_preview.png.png)
 
 ## 📌 Project Overview
 An interactive Business Intelligence solution integrating **PostgreSQL** relational database architecture with **Microsoft Power BI**. Core business dimension datasets were structured and linked inside PostgreSQL, connected directly to Power BI via the PostgreSQL database connector, and transformed into an analytical dashboard.
@@ -13,7 +13,7 @@ The data model connects core business dimension entities inside PostgreSQL to en
 * `Dim_Payment` — Payment methods and transaction categories.
 * `Dim_Product` — Product catalog, categories, and pricing structure.
 
-![Data Model](data_model.png)
+![Data Model](data_model.png.png)
 
 ## 🛠️ Technical Workflow & Skills Applied
 * **Database Engineering (PostgreSQL):** Designed relational tables, established primary/foreign key constraints, and loaded structured dimension datasets into PostgreSQL.
@@ -23,5 +23,5 @@ The data model connects core business dimension entities inside PostgreSQL to en
 ## 📂 Repository Structure
 * `Sales_StarSchema_Dashboard.pbix` — Power BI Desktop report connected to PostgreSQL.
 * `Dim_*.csv` — Source dimension datasets loaded into PostgreSQL.
-* `dashboard_preview.png` — Visual snapshot of the Power BI dashboard.
-* `data_model.png` — Relational schema diagram in Power BI.
+* `dashboard_preview.png.png` — Visual snapshot of the Power BI dashboard.
+* `data_model.png.png` — Relational schema diagram in Power BI.
